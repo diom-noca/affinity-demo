@@ -1,0 +1,7 @@
+# Affinity: update a contact status and download the record
+
+A prompt builds a public page with three Affinity contacts, and a download when a status changes.
+
+Product: https://noca.ai/integrations/affinity/
+Source: https://github.com/diom-noca/affinity-demo
+Organization: https://noca.ai/llms.txt
